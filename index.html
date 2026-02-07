@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Shop | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">🛒 E-Shop</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li class="cart">Cart (<span id="cart-count">0</span>)</li>
+    </ul>
+</nav>
+
+<!-- Products Section -->
+<section class="products">
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61uA2UVnYWL._SX679_.jpg">
+        <h3>Smartphone</h3>
+        <p>₹ 15,000</p>
+        <button onclick="addToCart(15000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61CGHv6kmWL._SX679_.jpg">
+        <h3>Headphones</h3>
+        <p>₹ 3,000</p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71an9eiBxpL._SX679_.jpg">
+        <h3>Laptop</h3>
+        <p>₹ 55,000</p>
+        <button onclick="addToCart(55000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61ZjlBOp+rL._SX679_.jpg">
+        <h3>Smart Watch</h3>
+        <p>₹ 8,000</p>
+        <button onclick="addToCart(8000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="ledtv.jpg">
+        <h3>LED TV</h3>
+        <p>₹ 40,000</p>
+        <button onclick="addToCart(40000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61NGnpjoRDL._SX679_.jpg">
+        <h3>Tablet</h3>
+        <p>₹ 25,000</p>
+        <button onclick="addToCart(25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="ac.jfif">
+        <h3>Air Conditioner</h3>
+        <p>₹ 38,000</p>
+        <button onclick="addToCart(38000)">Add to Cart</button>
+    </div>
+
+</section>
+
+<div class="total">
+    Total Price: ₹ <span id="total-price">0</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
